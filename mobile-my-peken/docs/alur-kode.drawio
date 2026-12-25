@@ -1,0 +1,222 @@
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="navigasi-modul" name="1. Alur Navigasi &amp; Modul">
+    <mxGraphModel dx="1422" dy="880" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="880" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="n-main" value="main.dart → my_peken_app.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;MyPekenApp + AppScope (AppControllers)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#2E6F40;strokeColor=#1F4E2C;fontColor=#FFFFFF;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="25" width="300" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n-shell" value="app/main_shell.dart — MainShell&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Unified Account &amp;amp; Mode Pembeli / Penjual&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#DAA520;strokeColor=#A47B14;fontColor=#2A210D;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="125" width="300" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="n-auth" value="features/auth/screens/auth_screen.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;AuthScreen (Masuk / Daftar + Google)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#FFF8E7;strokeColor=#DAA520;fontColor=#4A4A4A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="900" y="125" width="280" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lane-buyer" value="Mode Pembeli (features/buyer/)" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#F2F0EF;strokeColor=#2E6F40;fontColor=#2E6F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="240" width="580" height="580" as="geometry" />
+        </mxCell>
+
+        <mxCell id="b-home" value="home_screen.dart (HomeScreen)&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Lokasi Sarbagita, Cari, Kategori, Sort&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#2E6F40;fontColor=#4A4A4A;" vertex="1" parent="lane-buyer">
+          <mxGeometry x="30" y="60" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="b-detail" value="product_detail_screen.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Galeri, Varian, Stok, Ulasan&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#2E6F40;fontColor=#4A4A4A;" vertex="1" parent="lane-buyer">
+          <mxGeometry x="310" y="60" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="b-cart" value="cart_screen.dart + cart_guard.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Single-Seller Cart &amp;amp; Guard Login&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#2E6F40;fontColor=#4A4A4A;" vertex="1" parent="lane-buyer">
+          <mxGeometry x="30" y="190" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="b-checkout" value="checkout_screen.dart (CheckoutScreen)&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Alamat, Kurir, Pembayaran, Biaya 1%&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#E6F4EA;strokeColor=#2E6F40;fontColor=#2E6F40;fontStyle=1;" vertex="1" parent="lane-buyer">
+          <mxGeometry x="310" y="190" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="b-wallet" value="buyer_wallet_screen.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Saldo Refund, Riwayat, Tarik Saldo&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#2E6F40;fontColor=#4A4A4A;" vertex="1" parent="lane-buyer">
+          <mxGeometry x="30" y="330" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="b-account" value="app/account_tab.dart (AccountTab)&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Profil, Auth, Buka Toko, Ganti Mode&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#2E6F40;fontColor=#4A4A4A;" vertex="1" parent="lane-buyer">
+          <mxGeometry x="310" y="330" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="b-withdraw" value="wallet_widgets.dart — showWithdrawSheet&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Min Rp10.000 &amp;amp; Rek &amp;gt;= 8 digit&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFF8E7;strokeColor=#DAA520;fontColor=#4A4A4A;" vertex="1" parent="lane-buyer">
+          <mxGeometry x="30" y="465" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lane-seller" value="Mode Penjual (features/seller/)" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#F2F0EF;strokeColor=#A47B14;fontColor=#4A4A4A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="660" y="240" width="580" height="580" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s-kyc" value="kyc_registration_screen.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Form KYC + Upload Foto (Logo, KTP, Selfie)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#E6F4EA;strokeColor=#088218;fontColor=#088218;fontStyle=1;" vertex="1" parent="lane-seller">
+          <mxGeometry x="30" y="60" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s-verify" value="kyc_verification_screen.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Menunggu Admin → Disetujui &amp;amp; Aktif&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FDF0D5;strokeColor=#DAA520;fontColor=#9A6700;fontStyle=1;" vertex="1" parent="lane-seller">
+          <mxGeometry x="310" y="60" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s-dash" value="seller_dashboard_screen.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Profil Toko &amp;amp; Penting Hari Ini&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#2E6F40;fontColor=#4A4A4A;" vertex="1" parent="lane-seller">
+          <mxGeometry x="30" y="190" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s-prod" value="etalase_screen.dart (EtalaseScreen)&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Daftar &amp;amp; Cari Produk Etalase&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#2E6F40;fontColor=#4A4A4A;" vertex="1" parent="lane-seller">
+          <mxGeometry x="310" y="190" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s-wallet" value="seller_wallet_screen.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Penjualan, Pengeluaran, Tarik Dana&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#2E6F40;fontColor=#4A4A4A;" vertex="1" parent="lane-seller">
+          <mxGeometry x="30" y="330" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s-form" value="product_form_screen.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Tambah/Edit + Upload Foto Produk&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFF8E7;strokeColor=#DAA520;fontColor=#4A4A4A;" vertex="1" parent="lane-seller">
+          <mxGeometry x="310" y="330" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s-chat" value="seller_chat_screen.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Daftar Percakapan &amp;amp; ChatRoomScreen&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#FFFFFF;strokeColor=#2E6F40;fontColor=#4A4A4A;" vertex="1" parent="lane-seller">
+          <mxGeometry x="30" y="465" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s-upload" value="image_upload_box.dart + image_picker&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Galeri / Kamera + Preview &amp;lt;= 10MB&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#E8F1FD;strokeColor=#1B4FB0;fontColor=#1B4FB0;fontStyle=1;" vertex="1" parent="lane-seller">
+          <mxGeometry x="310" y="465" width="240" height="64" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#4A4A4A;" edge="1" parent="1" source="n-main" target="n-shell">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="Login / Daftar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#DAA520;" edge="1" parent="1" source="n-shell" target="n-auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="isSellerMode = false" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#2E6F40;" edge="1" parent="1" source="n-shell" target="lane-buyer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="isSellerMode = true" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#A47B14;" edge="1" parent="1" source="n-shell" target="lane-seller">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#2E6F40;" edge="1" parent="lane-buyer" source="b-home" target="b-detail">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#2E6F40;" edge="1" parent="lane-buyer" source="b-home" target="b-cart">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#2E6F40;" edge="1" parent="lane-buyer" source="b-cart" target="b-checkout">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#DAA520;" edge="1" parent="lane-buyer" source="b-wallet" target="b-withdraw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#088218;" edge="1" parent="lane-seller" source="s-kyc" target="s-verify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#2E6F40;" edge="1" parent="lane-seller" source="s-verify" target="s-dash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#2E6F40;" edge="1" parent="lane-seller" source="s-dash" target="s-prod">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#DAA520;" edge="1" parent="lane-seller" source="s-prod" target="s-form">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#1B4FB0;" edge="1" parent="lane-seller" source="s-form" target="s-upload">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#2E6F40;" edge="1" parent="lane-seller" source="s-dash" target="s-wallet">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#2E6F40;" edge="1" parent="lane-seller" source="s-wallet" target="s-chat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="Buka Toko / KYC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;dashed=1;strokeColor=#088218;" edge="1" parent="1" source="b-account" target="s-kyc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="state-arsitektur" name="2. Arsitektur Modular &amp; State">
+    <mxGraphModel dx="1422" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1240" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="l-core" value="lib/core/ (Shared DRY Layer)" style="swimlane;whiteSpace=wrap;html=1;startSize=30;fillColor=#F2F0EF;strokeColor=#6B7280;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="320" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="c-theme" value="theme/app_theme.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Palet Warna Web MyPeken + ThemeData&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E6F40;strokeColor=#1F4E2C;fontColor=#FFFFFF;" vertex="1" parent="l-core">
+          <mxGeometry x="20" y="48" width="280" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="c-utils" value="utils/formatters.dart &amp;amp; image_picker_helper.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Rupiah, tanggal, validasi, upload foto &amp;lt;=10MB&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E6F40;" vertex="1" parent="l-core">
+          <mxGeometry x="20" y="124" width="280" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="c-widgets" value="widgets/common_widgets.dart, product_thumb.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;AppCard, StatusBadge, LabeledField/Dropdown&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E7;strokeColor=#DAA520;" vertex="1" parent="l-core">
+          <mxGeometry x="20" y="206" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="c-upload" value="widgets/image_upload_box.dart &amp;amp; wallet_widgets.dart&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Upload Preview &amp;amp; Dompet Buyer/Seller&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F1FD;strokeColor=#1B4FB0;" vertex="1" parent="l-core">
+          <mxGeometry x="20" y="282" width="280" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="l-state" value="lib/app/app_scope.dart — Modular Controllers" style="swimlane;whiteSpace=wrap;html=1;startSize=30;fillColor=#E6F4EA;strokeColor=#2E6F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="430" y="40" width="330" height="450" as="geometry" />
+        </mxCell>
+        <mxCell id="st-auth" value="AuthState (features/auth/state/)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E6F40;" vertex="1" parent="l-state">
+          <mxGeometry x="25" y="46" width="280" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="st-prod" value="ProductState (features/products/state/)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E6F40;" vertex="1" parent="l-state">
+          <mxGeometry x="25" y="108" width="280" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="st-cart" value="CartState (features/buyer/cart/state/)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E6F40;" vertex="1" parent="l-state">
+          <mxGeometry x="25" y="170" width="280" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="st-kyc" value="KycState (features/seller/kyc/state/)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDF0D5;strokeColor=#DAA520;" vertex="1" parent="l-state">
+          <mxGeometry x="25" y="232" width="280" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="st-wallet" value="WalletState (features/wallet/state/)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E6F40;" vertex="1" parent="l-state">
+          <mxGeometry x="25" y="294" width="280" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="st-chat" value="ChatState (features/seller/chat/state/)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E6F40;" vertex="1" parent="l-state">
+          <mxGeometry x="25" y="356" width="280" height="48" as="geometry" />
+        </mxCell>
+
+        <mxCell id="l-ui" value="lib/features/*/screens/ (UI Screens)" style="swimlane;whiteSpace=wrap;html=1;startSize=30;fillColor=#F2F0EF;strokeColor=#2E6F40;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="830" y="40" width="350" height="450" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-app" value="app/: my_peken_app, main_shell, account_tab" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#4A4A4A;" vertex="1" parent="l-ui">
+          <mxGeometry x="25" y="50" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-auth" value="features/auth/: AuthScreen" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E7;strokeColor=#DAA520;" vertex="1" parent="l-ui">
+          <mxGeometry x="25" y="130" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-buyer" value="features/buyer/: Home, Detail, Cart, Checkout, Wallet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E6F40;" vertex="1" parent="l-ui">
+          <mxGeometry x="25" y="210" width="300" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ui-seller" value="features/seller/: KYC Registration, KYC Verification,&lt;br&gt;Dashboard, Etalase, ProductForm, Wallet, Chat" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2E6F40;" vertex="1" parent="l-ui">
+          <mxGeometry x="25" y="310" width="300" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ae1" value="notifyListeners()" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#2E6F40;" edge="1" parent="1" source="l-state" target="l-ui">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae2" value="Aksi pengguna" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;dashed=1;strokeColor=#E35336;" edge="1" parent="1" source="l-ui" target="l-state">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1005" y="545" />
+              <mxPoint x="595" y="545" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ae3" value="Tema, Formatter, Upload &amp;amp; Komponen Reusable" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;strokeColor=#DAA520;" edge="1" parent="1" source="l-core" target="l-ui">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="610" />
+              <mxPoint x="1005" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
